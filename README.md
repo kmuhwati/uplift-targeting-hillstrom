@@ -159,3 +159,7 @@ reports/          figures/, tables/, RESULTS.md, metrics.json
 - Athey, S. & Wager, S. (2021). *Policy learning with observational data.* Econometrica.
 - Deng, A. et al. (2013). *Improving the sensitivity of online controlled experiments by utilizing pre-experiment data* (CUPED).
 - Data: Hillstrom, K. (2008). MineThatData E-Mail Analytics and Data Mining Challenge.
+
+## Author
+
+Built by [Kumbirai Muhwati](https://kmuhwati.github.io/). More projects, including two with live demos, are on the portfolio.
